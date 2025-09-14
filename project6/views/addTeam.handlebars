@@ -1,0 +1,12 @@
+<h2>Add New Team</h2>
+
+<form method="POST" action="{{#if tournamentId}}/tournaments/{{tournamentId}}/add-team{{else}}/teams{{/if}}">
+    <div class="form-group col-md-4">
+        <label for="team_name">Team Name</label>
+        <input type="text" class="form-control" name="team_name" id="team_name" required>
+    </div>
+
+
+    <a href="/home" class="btn btn-success">Home</a>
+    <button type="submit" class="btn btn-primary">Add Team</button>
+</form>

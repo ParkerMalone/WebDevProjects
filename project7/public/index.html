@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>YouTube Video Player</title>
+</head>
+<body>
+    <h1>2024 Olympic Finals</h1>
+    <yt-add-video></yt-add-video>
+    <yt-video-list></yt-video-list>
+    <yt-video-player></yt-video-player>
+
+    <script src="./yt-add-video.js"></script>
+    <script src="./yt-video-list.js"></script>
+    <script src="./yt-video-player.js"></script>
+    <script>
+        document.body.addEventListener('video-selected', (e) => {
+            const player = document.querySelector('yt-video-player');
+            player.setAttribute('video-url', e.detail.url);
+        });
+
+        document.body.addEventListener('video-added', () => {
+            const list = document.querySelector('yt-video-list');
+            list.fetchVideos();
+        });
+    </script>
+</body>
+</html>

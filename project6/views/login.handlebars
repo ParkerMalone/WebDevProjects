@@ -1,0 +1,43 @@
+<div class="row justify-content-center mt-4">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-body">
+                {{#if user}}
+                <div class="text-center">
+                    <p class="card-text">You're already logged in as <strong>{{user}}</strong>.</p>
+                    <form method="POST" action="/logout">
+                        <button class="btn btn-secondary btn-block">Logout</button>
+                    </form>
+                </div>
+                {{else}}
+                <h5 class="card-title text-center">Login</h5>
+                <form id="loginForm" method="POST" action="/login" class="mb-3">
+                    <div class="form-group">
+                        <input type="text" name="username" class="form-control" placeholder="Username" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" name="password" class="form-control" placeholder="Password" required>
+                    </div>
+                    <button class="btn btn-primary btn-block">Login</button>
+                </form>
+
+                <hr />
+
+                <h5 class="card-title text-center">Register</h5>
+                <form id="registerForm" method="POST" action="/register">
+                    <div class="form-group">
+                        <input type="text" name="username" class="form-control" placeholder="New Username" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" name="password" class="form-control" placeholder="New Password" required>
+                    </div>
+                    <button class="btn btn-success btn-block">Register</button>
+                </form>
+                {{/if}}
+            </div>
+        </div>
+        <div class="text-center mt-3">
+            <a href="/home" class="btn btn-outline-secondary">Back to Home</a>
+        </div>
+    </div>
+</div>

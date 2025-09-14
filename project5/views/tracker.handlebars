@@ -1,0 +1,38 @@
+<h2>Game Tracker</h2>
+
+<form method="GET" action="/games/search" class="form-inline mb-3">
+    <div class="form-group mr-2">
+        <input type="text" name="q" class="form-control" placeholder="Search teams, locations, or date..." required>
+    </div>
+    <button type="submit" class="btn btn-outline-primary">Search</button>
+</form>
+
+
+<!-- maybe fix table? --> 
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Date</th>
+            <th>Home Team</th>
+            <th>Score</th>
+            <th>Away Team</th>
+            <th>Score</th>
+            <th>Location</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{#each games}}
+        <tr>
+            <td>{{this.game_date}}</td>
+            <td>{{this.home_team}}</td>
+            <td>{{this.home_score}}</td>
+            <td>{{this.away_team}}</td>
+            <td>{{this.away_score}}</td>
+            <td>{{this.location}}</td>
+        </tr>
+        {{/each}}
+    </tbody>
+</table>
+
+<hr/>
+

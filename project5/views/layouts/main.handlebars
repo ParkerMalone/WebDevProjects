@@ -1,0 +1,37 @@
+<!doctype html> 
+<html lang="en"> 
+  <head> 
+    <!-- Required meta tags --> 
+    <meta charset="utf-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> 
+ 
+    <!-- Bootstrap CSS --> 
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css" integrity="sha384-GJzZqFGwb1QTTN6wy59ffF1BuGJpLSa9DkKMp0DgiMDm4iYMj70gZWKYbI706tWS" crossorigin="anonymous"> 
+    <link rel="stylesheet" href="styles.css">  
+ 
+    <title>Tournament Game Tracker</title> 
+  </head> 
+  <body> 
+	  <!-- bootstrap container --> 
+	  <div class="container"> 
+		 
+		<!-- common header --> 
+		<h1 class="display-3">Tournament Game Tracker</h1> 
+		<p class="lead"> 
+			Track Games, scores and locations for a tournament. 
+		</p> 
+		<hr/> 
+        <div class="mb-4">
+			<a href="/home" class="btn btn-success">Home</a>
+          <a href="/teams/new" class="btn btn-primary mr-2">Add Team</a>
+          <a href="/locations/new" class="btn btn-secondary mr-2">Add Location</a>
+          <a href="/games/new" class="btn btn-success">Add Game</a>
+        </div>
+ 
+	    {{{body}}} 
+		 
+		<!-- common footer --> 
+		<hr/> 
+	  </div> 
+  </body> 
+</html>

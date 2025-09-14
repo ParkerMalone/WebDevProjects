@@ -1,0 +1,55 @@
+<h2>Search Results for "{{query}}"</h2>
+
+<a href="/home" class="btn btn-secondary mb-3">Back to Tracker</a>
+
+<h4>Matching Teams</h4>
+<ul>
+    {{#if teams.length}}
+        {{#each teams}}
+            <li>{{this.name}} (ID: {{this.id}})</li>
+        {{/each}}
+    {{else}}
+        <li>No matching teams.</li>
+    {{/if}}
+</ul>
+
+<h4>Matching Locations</h4>
+<ul>
+    {{#if locations.length}}
+        {{#each locations}}
+            <li>{{this.name}} (ID: {{this.id}})</li>
+        {{/each}}
+    {{else}}
+        <li>No matching locations.</li>
+    {{/if}}
+</ul>
+
+<h4>Matching Games</h4>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Date</th>
+            <th>Home Team</th>
+            <th>Score</th>
+            <th>Away Team</th>
+            <th>Score</th>
+            <th>Location</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{#if games.length}}
+            {{#each games}}
+                <tr>
+                    <td>{{this.game_date}}</td>
+                    <td>{{this.home_team}}</td>
+                    <td>{{this.home_score}}</td>
+                    <td>{{this.away_team}}</td>
+                    <td>{{this.away_score}}</td>
+                    <td>{{this.location}}</td>
+                </tr>
+            {{/each}}
+        {{else}}
+            <tr><td colspan="6">No matching games.</td></tr>
+        {{/if}}
+    </tbody>
+</table>
